@@ -78,7 +78,7 @@ I audited the current site at [credex.center](https://credex.center/) before des
 
 The redesign uses a **bold editorial style**: one strong accent color, oversized heavy headlines, flat sharp panels, and lots of white space.
 
-- **Theme:** [Bootswatch **Flatly**](https://bootswatch.com/flatly/), customized with a coral accent (`#ec6650`) through CSS variables in `src/custom.css`
+- **Theme:** [Bootswatch **United**](https://bootswatch.com/flatly/), customized with a coral accent (`#ec6650`) through CSS variables in `src/custom.css`
 - **Typography:** [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) (Google Fonts), with a tight, uppercase `display-heading` style for hero headlines
 - **Signature elements:**
   - Split hero with a dark "Company Overview" fact panel
@@ -98,7 +98,7 @@ Per the project rules, **components are my own** and styling uses **Bootstrap cl
 | [Vite](https://vite.dev/) | Dev server and build tool |
 | JavaScript (JSX) | Language, **no TypeScript** |
 | [Bootstrap](https://getbootstrap.com/) | Layout, utilities, and styling (**classes only**) |
-| [Bootswatch](https://bootswatch.com/) (Flatly theme) | Bootstrap theme |
+| [Bootswatch](https://bootswatch.com/) (United theme) | Bootstrap theme |
 | [React Router DOM](https://reactrouter.com/) | Client-side routing (SPA) |
 | [Bootstrap Icons](https://icons.getbootstrap.com/) | Icon font *(remove this row if you did not use icons)* |
 | [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) | Typeface (Google Fonts) |
