@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
+import logo from '../assets/CRED-3-2.png'
 
 const links = [
   { id: 1, label: 'Home', path: '/' },
@@ -16,8 +17,8 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg bg-primary navbar-dark sticky-top">
       <div className="container">
-        <Link className="navbar-brand fw-bold" to="/" onClick={() => setIsOpen(false)}>
-          CREDEx
+        <Link to="/" onClick={() => setIsOpen(false)}>
+          <img src={logo} alt="CREDEx logo" height="40" className="d-block" />
         </Link>
         <button
           className="navbar-toggler"
