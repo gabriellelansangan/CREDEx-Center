@@ -3,9 +3,9 @@ import SectionHeading from '../components/SectionHeading'
 import ServiceCard from '../components/ServiceCard'
 import StatCard from '../components/StatCard'
 import TeamCard from '../components/TeamCard'
-import { services } from '../data/services'
-import { stats } from '../data/stats'
-import { teamMembers } from '../data/team'
+import { services } from '../information/services'
+import { stats } from '../information/stats'
+import { teamMembers } from '../information/team'
 
 function Home() {
   return (

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import PageHero from '../components/PageHero'
 import FormInput from '../components/FormInput'
-import { credentialHolders } from '../data/directory'
+import { credentialHolders } from '../information/directory'
 
 function Directory() {
   const [search, setSearch] = useState('')

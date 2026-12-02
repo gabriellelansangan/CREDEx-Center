@@ -1,5 +1,5 @@
 import PageHero from '../components/PageHero'
-import { services } from '../data/services'
+import { services } from '../information/services'
 
 function Services() {
   return (

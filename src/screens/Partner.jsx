@@ -4,7 +4,7 @@ import SectionHeading from '../components/SectionHeading'
 import ServiceCard from '../components/ServiceCard'
 import FormInput from '../components/FormInput'
 import Button from '../components/Button'
-import { partnerBenefits, partnershipTypes } from '../data/partnerBenefits'
+import { partnerBenefits, partnershipTypes } from '../information/partnerBenefits'
 
 const initialFormData = {
   organizationName: '',
