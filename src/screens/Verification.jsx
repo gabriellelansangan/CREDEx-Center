@@ -2,7 +2,7 @@ import { useState } from 'react'
 import PageHero from '../components/PageHero'
 import FormInput from '../components/FormInput'
 import Button from '../components/Button'
-import { credentialHolders } from '../data/directory'
+import { credentialHolders } from '../information/directory'
 
 function Verification() {
   const [credentialId, setCredentialId] = useState('')
