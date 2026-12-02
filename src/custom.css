@@ -1,0 +1,59 @@
+:root {
+  --bs-primary: #ec6650;
+  --bs-primary-rgb: 236, 102, 80;
+  --bs-body-font-family: 'Inter Tight', system-ui, sans-serif;
+  --bs-body-bg: #f4f2ee;
+  --bs-body-color: #111111;
+  --bs-dark-rgb: 28, 28, 28;
+}
+
+.btn-primary {
+  --bs-btn-bg: #ec6650;
+  --bs-btn-border-color: #ec6650;
+  --bs-btn-color: #111;
+  --bs-btn-hover-bg: #d9553f;
+  --bs-btn-hover-border-color: #d9553f;
+  --bs-btn-hover-color: #111;
+  --bs-btn-active-bg: #c84b36;
+  --bs-btn-active-border-color: #c84b36;
+}
+
+.display-heading {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+  text-transform: uppercase;
+  font-size: clamp(2.75rem, 9vw, 7rem);
+}
+
+.statement {
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.5; /* more room between lines */
+  font-size: clamp(1.9rem, 5vw, 4rem);
+}
+
+.pill {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0.1em 0.3em; /* breathing room on all sides */
+  line-height: 1.1;
+  border-radius: 999px;
+  white-space: nowrap; /* never split a pill across two lines */
+  color: #111;
+}
+
+.pill-filled {
+  background: var(--bs-primary);
+  padding: 0.08em 0.5em 0.14em;
+}
+
+.pill-outline {
+  border: 2px solid #111;
+  padding: 0.08em 0.5em 0.14em;
+}
+
+.pill-image {
+  width: 2.6em;
+  height: 1.05em;
+}
